@@ -1,0 +1,10 @@
+{
+  "note": "Them 200 anh mo phong vao 30 anh that de xem AP50 tren anh that co tang so voi real_only khong (domain gap dong vai tron).",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

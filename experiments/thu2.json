@@ -1,0 +1,10 @@
+{
+  "note": "Giam synthetic tu 200 xuong 100 anh (doi mot yeu to so voi thu1) de kiem thi truong it anh mau hon co giu duoc AP50 tren anh that.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

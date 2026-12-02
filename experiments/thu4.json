@@ -1,0 +1,10 @@
+{
+  "note": "Tren thu3, them augmentation nang cao mosaic 1.0 ghep 4 anh thanh mot de model thay nhieu bo canh hon trong cung so buoc.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
